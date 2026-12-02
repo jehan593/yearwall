@@ -32,7 +32,7 @@ the app, review the status list, and press **Apply** to set today's wallpaper. T
 ## Build
 
 ```sh
-./gradlew assembleRelease   # app/build/outputs/apk/release/app-release.apk
+./gradlew assembleDebug   # app/build/outputs/apk/debug/app-debug.apk
 ```
 
 Requires an Android SDK path in `local.properties` (`sdk.dir=...`).
